@@ -37,6 +37,15 @@ just make an operator overloading like this
     return 2DVector(this->x + other.x, this->y + other.y);
 }
 ```
+```cpp
+int main() {
+    2DVector first(1.3, 2.5);
+    2DVector second(0.2, 4.2);
+
+    // we want to add the vectors
+    2DVector sum = first + second; // very cool
+}
+```
 
 > [!NOTE]
 > you can overload a lot of operators...
