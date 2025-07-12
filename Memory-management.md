@@ -47,7 +47,7 @@ if you read the [class page](), it is not the first time you heard of constructo
 
 They are functions that run when the object is created or when the program leave the scope that own him.
 
-in this very simplified case, you see that the pointer is initialized via the dlopen function, in the constructor of the class and destroy in the destructor of the class.
+in this very simplified case, you see that the pointer is initialized via the dlopen function, in the constructor of the class and destroy in the destructor of the class. (if you want to see what the [real encapsulation](https://github.com/PouletHalal/RayTracer/blob/main/include/libLoaders/LDLoader.hpp) looks like... (no stealing<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4LwAfElFeocswPa0Kr7roKAoeDU4tR1y64w&s" height="40px"/>))
 
 in encapsulations, all the memory allocated in the class have to be destroy at the end of the class, dont let anyone steal your pointers.
 
