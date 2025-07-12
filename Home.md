@@ -7,4 +7,4 @@ Summary:
 - [Memory management](https://github.com/Modz-Innovation/Cpp-cheat-sheet/wiki/Memory-management)
 - [What is inheritence](https://github.com/Modz-Innovation/Cpp-cheat-sheet/wiki/Inheritence)
 - [Interfaces and abstractions]()
-- [Cannonical form]()
+- [Canonical form](https://github.com/Modz-Innovation/Cpp-cheat-sheet/wiki/Canonical-form)
