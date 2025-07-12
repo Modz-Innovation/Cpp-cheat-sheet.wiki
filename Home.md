@@ -2,8 +2,8 @@ Welcome to the wiki home page:
 
 Summary:
 
-- [What is a class]()
-- [Where and when i do a class]()
+- [What is a class](https://github.com/Modz-Innovation/Cpp-cheat-sheet/wiki/What-is-a-class)
+- [Where and when i do a class](https://github.com/Modz-Innovation/Cpp-cheat-sheet/wiki/Where-and-when-i-do-a-class)
 - [Memory management]()
 - [What is inheritence]()
 - [Interfaces and abstractions]()
