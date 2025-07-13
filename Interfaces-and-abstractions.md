@@ -1,4 +1,4 @@
-<img src="https://media1.tenor.com/m/elYtbBiu9d8AAAAC/bugs-life-a-bugs-life.gif" />
+<img src="https://media2.giphy.com/media/v1.Y2lkPTZjMDliOTUyOGdhMGo3OWRhd2k0djF6MjlpZ2F1NjZjdzlncGVhb2pnOHY2dWV2diZlcD12MV9naWZzX3NlYXJjaCZjdD1n/BcsP48Gi2cqLS/source.gif"/>
 
 When doing OOP, we always want to simplify everything by making it generic.
 
