@@ -36,7 +36,7 @@ Welcome to the world of OOP, where you can make abstractions for your classes, c
 Lets retake the example above with a new class:
 ```cpp
 class IAnimal {
-  public
+  public:
     virtual void eat() = 0;
 };
 
@@ -69,3 +69,40 @@ we have a class called an "Interface": ```class IAnimal```, this class is only c
 `virtual` keyword means that it can be replace in child classes, and `override` means that the method replace the one from the parent class.
 
 for more infos about [how it works](https://pabloariasal.github.io/2017/06/10/understanding-virtual-tables/)
+
+### Abstract classes
+
+An abstract class is defined by "a class with at least one pure virtual method". They are meant to give "default methods" or define generic behavior to all of the child classes classes.
+
+```cpp
+class IAnimal {
+  public:
+    virtual void eat() = 0;
+};
+
+class AMammal: public IAnimal {
+  protected:
+    int hairNb_;
+};
+
+class AAquaticMammal: public AMammal {
+  public:
+    virtual void swim() {
+        std::cout << "life could be a dream !" << std::endl;
+    }
+};
+
+class Wale: public AAquaticMammal {
+  public:
+    void eat() override {
+      std::cout << "try find a fish to eat" << std::endl;
+      this->swim();
+      std::cout << "fish found: gnom gnom gnom..." << std::endl;
+      std::cout << "btw i have " << this->hairNb_ << " number of hair" << std::endl;  
+    }
+};
+```
+
+And just like that, we created a new class that keeps the generic behaviour of the parent classes and only define the specificity that belong to her :)
+
+<img src="https://i.imgflip.com/6rgla7.gif"/>
